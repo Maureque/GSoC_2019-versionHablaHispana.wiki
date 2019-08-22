@@ -1,5 +1,8 @@
 ## Bienvenido al proyecto dentro del marco de **Google Summer of Code 2019** (GSoC) con OSGeo y asociación gvSIG
-      
+
+### [Wiki page in English](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki)   
+### [Pagina Wiki in Italiano](https://github.com/Maureque/GSoC_2019-Italiano/wiki)
+
 ### Proyecto: **_Crear nuevas reglas para el Marco de Topología en gvSIG Desktop._**
 
 Para ver la documentación del proyecto se sugiere seguir el siguiente orden:
