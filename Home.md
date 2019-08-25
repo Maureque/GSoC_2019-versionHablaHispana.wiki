@@ -22,7 +22,7 @@ Para ver la documentación del proyecto se sugiere seguir el siguiente orden:
 
     4b. [Reporte semanal 4 (Junio 17 a Junio 23)](https://github.com/Maureque/2019GSoC_versionHablaHispana/wiki/4b.-Reporte-Semanal-4-(Junio-17-a-Junio-23))
 
-5. [Regla topológica: El punto debe estar cubiero por la línea](https://github.com/Maureque/2019GSoC_versionHablaHispana/wiki/5.-El-punto-debe-estar-cubiero-por-la-l%C3%ADnea)
+5. [Regla topológica: El punto debe estar cubierto por la línea](https://github.com/Maureque/2019GSoC_versionHablaHispana/wiki/5.-El-punto-debe-estar-cubierto-por-la-l%C3%ADnea)
 
     5a. [Reporte semanal 5 (Junio 24 a June 30)](https://github.com/Maureque/2019GSoC_versionHablaHispana/wiki/5a.-Reporte-Semanal-5-(Junio-24-a-Junio-30))
 
